@@ -303,10 +303,10 @@ h1 {
 }
 
 /* On compact screens the title and description get the full content width.
-   The platform row and the independent GitHub link share a line beneath the title. */
+   The platform row and the independent GitHub link share a line beneath the description. */
 @media (max-width: 959px) {
     .project-item {
-        grid-template-areas: "icon title" "icon meta" "icon desc";
+        grid-template-areas: "icon title" "icon desc" "icon meta";
         grid-template-columns: 52px minmax(0, 1fr);
         grid-template-rows: auto auto auto;
         row-gap: 4px;
